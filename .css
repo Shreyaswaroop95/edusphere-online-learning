@@ -1,0 +1,327 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f8f9ff;
+    color: #25254a;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+}
+
+.logo {
+    color: #6254d9;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #25254a;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #6254d9;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #6254d9, #9385f5);
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: white;
+    color: #6254d9;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Common Sections */
+section:not(.hero) {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* About */
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Courses */
+.course-container,
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.course-card,
+.feature-card {
+    background-color: white;
+    padding: 30px 20px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.course-card h3,
+.feature-card h3 {
+    color: #6254d9;
+    margin-bottom: 15px;
+}
+
+.course-card p,
+.feature-card p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.course-btn {
+    display: inline-block;
+    background-color: #6254d9;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Features */
+.features {
+    background-color: #eeecff;
+}
+
+/* Contact */
+.contact {
+    background-color: white;
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background-color: #25254a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        padding: 50px 7%;
+    }
+}
+
+/* Course Card Improvements */
+
+.section-subtitle {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.course-card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(98, 84, 217, 0.2);
+}
+
+.course-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.course-card span {
+    color: #777;
+    font-size: 14px;
+}
+
+.course-btn {
+    transition: background-color 0.3s ease;
+}
+
+.course-btn:hover {
+    background-color: #4033a8;
+}
+
+/* Testimonials Section */
+
+.testimonials {
+    background-color: #f8f9ff;
+}
+
+.testimonial-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.testimonial-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+.testimonial-card h3 {
+    color: #6254d9;
+    margin-bottom: 10px;
+}
+
+.testimonial-card p {
+    line-height: 1.6;
+}
+
+.stars {
+    color: orange;
+    margin-bottom: 12px;
+}
+
+/* Professional Footer */
+
+footer {
+    background-color: #25254a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    line-height: 1.8;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+
+    .course-card,
+    .feature-card,
+    .testimonial-card {
+        width: 45%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 40px 7%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .course-card,
+    .feature-card,
+    .testimonial-card {
+        width: 100%;
+    }
+
+    section:not(.hero) {
+        padding: 45px 6%;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+}
